@@ -1,0 +1,38 @@
+search:
+  all_in_cap: 420000          # price + rehab stress
+  units_min: 2
+  units_max: 4
+
+rehab:
+  stress_case: 80000          # always scored at this
+  light_case: 20000           # shown for reference
+
+financing:
+  active: fha                 # registry key; friend, fha_203k later
+  fha:
+    rate: 0.070               # 30-yr FHA, rounded up from Dec 2026 averages
+    down_pct: 0.035
+    upfront_mip_pct: 0.0175   # rolled into the loan
+    annual_mip_pct: 0.0055
+    term_years: 30
+    closing_cost_pct: 0.03    # estimate, paid in cash
+
+reserves:
+  vacancy_pct: 0.08           # of rent
+  repairs_capex_pct: 0.15     # of rent, older housing
+  landlord_utilities_monthly: 0  # set if you cover water/common areas
+
+house_hack:
+  max_net_housing_cost: 700   # Pass if the owner's monthly cost is at or below this
+
+insurance:                    # whole building, from Buffalo and NY averages
+  base_annual: 1400
+  per_extra_unit: 400
+
+fallbacks:                    # used only when a field is missing
+  tax_rates:                  # annual tax as a share of price
+    buffalo_1to3_units: {optimistic: 0.011, conservative: 0.015}
+    buffalo_4_units:    {optimistic: 0.015, conservative: 0.025}
+    elsewhere_erie:     {optimistic: 0.022, conservative: 0.030}
+  rent_haircut_conservative: 0.85
+  owner_unit: smallest

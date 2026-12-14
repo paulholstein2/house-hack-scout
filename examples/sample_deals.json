@@ -1,0 +1,18 @@
+[
+  {
+    "id": "zillow-12345",
+    "source": "zillow",
+    "address": "123 Example St, Buffalo, NY 14213",
+    "url": "https://example.com/zillow-12345",
+    "price": {"value": 189000, "src": "listing", "conf": "high"},
+    "units": {"value": 2, "src": "listing", "conf": "high"},
+    "unit_beds": {"value": [2, 3], "src": "llm_description", "conf": "medium"},
+    "annual_taxes": {"value": null, "src": null, "conf": null},
+    "unit_rents": {"value": [1100, 1350], "src": "zillow_rent_estimate", "conf": "medium"},
+    "year_built": {"value": 1910, "src": "listing", "conf": "high"},
+    "condition_flags": ["as-is", "needs TLC"],
+    "fha_risk_flags": ["cash only"],
+    "days_on_market": 64,
+    "auction_date": null
+  }
+]

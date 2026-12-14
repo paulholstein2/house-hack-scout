@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# House Hack Scout: local only
+SPEC.md
+results/
